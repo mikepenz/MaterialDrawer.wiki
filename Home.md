@@ -4,8 +4,8 @@
 The wiki contains the specification of the public methods you can use with the drawer. 
 
 
-- Drawer Specification
-- Drawer.Result Specification
+- [Drawer Specification](https://github.com/mikepenz/MaterialDrawer/wiki/Drawer)
+- [Drawer.Result Specification](https://github.com/mikepenz/MaterialDrawer/wiki/Drawer.Result)
 
 
 - AccountHeader Specification
