@@ -292,30 +292,3 @@ Call this method to append a new Drawer to a existing Drawer.
 
  * **Parameters:** `result` — the Drawer.Result of an existing Drawer
  * **Returns:** 
-
-#### `private void createContent()`
-
-the helper method to create the content for the drawer
-
-#### `private IDrawerItem getDrawerItem(int position, boolean includeOffset)`
-
-get the drawerItem at a specific position
-
- * **Parameters:** `position` — 
- * **Returns:** 
-
-#### `private boolean checkDrawerItem(int position, boolean includeOffset)`
-
-check if the item is within the bounds of the list
-
- * **Parameters:**
-   * `position` — 
-   * `includeOffset` — 
- * **Returns:** 
-
-#### `private DrawerLayout.LayoutParams processDrawerLayoutParams(DrawerLayout.LayoutParams params)`
-
-helper to extend the layoutParams of the drawer
-
- * **Parameters:** `params` — 
- * **Returns:** 
