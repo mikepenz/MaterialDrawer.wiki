@@ -6,7 +6,7 @@ Get the Root view for the Header
 
  * **Returns:** 
 
-#### `public void setDrawer(Drawer.Result drawer)`
+#### `public void setDrawer(Drawer drawer)`
 
 Set the drawer for the AccountHeader so we can use it for the select
 
